@@ -16,7 +16,7 @@ class AverageOperator extends Operator:
       runningCount: Double,
       numbers: RPNStack
   ): Double = {
-    if (numbers.isEmpty)
+    if (numbers.isEmpty())
       calculateAverage(runningTotal, runningCount)
     else
       cumlativeCalculateAverage(

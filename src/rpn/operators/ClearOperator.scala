@@ -4,7 +4,7 @@ import rpn.RPNStack
 
 class ClearOperator extends Operator:
   def performOperation(numbers: RPNStack): Double = {
-    while (!numbers.isEmpty) numbers.pop()
+    while (!numbers.isEmpty()) numbers.pop()
     0;
   }
 
